@@ -349,5 +349,6 @@ var sp=null;try{sp=sessionStorage.getItem("blay_pw")}catch(e){}
 if(sp)rpc("check_pw",{pw:sp}).then(function(ok){if(ok)hostOk(sp)}).catch(function(){})}).catch(function(){});
 })();
 </script>
+  
 </body>
 </html>
